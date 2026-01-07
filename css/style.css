@@ -1,0 +1,185 @@
+/*초기화*/
+/*유니코드(생략가능)*/
+@charset 'utf-8';
+
+*{margin: 0; padding: 0; box-sizing: border-box;}
+ul, li{list-style: none;}
+a{text-decoration: none; user-select: none;}
+/*공통속성*/
+.inner{width: 1180px; margin: auto;}
+/*================================================*/
+/*header*/
+header{
+  width:100%;
+  border-bottom:1px solid #ddd;
+}
+header .inner{
+  height:120px;
+  position:relative;
+}
+header .inner h1{
+  position:absolute;
+  left:0;
+  bottom:15px;
+}
+header .inner h1 a{
+  font:bold 24px/1 Arial;
+  color:#444;
+}
+header .inner .util{
+  position:absolute;
+  top:20px;
+  right:30px;
+  display:flex;
+  gap:20px;
+}
+header .inner .util li a{
+  font:12px/1 Arial;
+  color:#999;
+}
+header .inner .util li a:hover{
+  color: #333;
+}
+header .inner #gnb{
+  position: absolute;
+  bottom:0;
+  right: 0;
+  display: flex;
+}
+header .inner #gnb li a{
+  display: block;
+  padding: 20px 30px;
+  font:bold 15px/1 Arial;
+  color:#555;
+  transition: .5s;
+}
+header .inner #gnb li a:hover{
+  background-color: #555;
+  color: #fff;
+}
+/*================================*/
+/*figure*/
+figure{
+  width: 100%;
+  /*전체 브라우저 높이에서 121px만큼 빼줌*/
+  height: calc(100vh - 121px);/*값과 연산식 사이 띄어쓰기해야 적용됨*/
+  background-color: #000;
+  position: relative;
+  overflow: hidden;/*넘치는 콘텐츠 가리기*/
+}
+figure video{
+  width: 100%;
+  height: 100%;
+  opacity: 0.3;
+  position: absolute;
+  top: 0; left: 0;
+  object-fit: cover;/*영상을 figure안쪽에 꽉 채우도록 설정*/
+}
+figure .inner{
+  position: relative;
+  margin-top: 250px;
+}
+figure .inner h1{
+  font:normal 120px/1 Arial;
+  color: #fff;
+  margin-bottom: 20px;
+}
+figure .inner p{
+  color: #888;
+  font:16px/1.4 Arial;
+  margin-bottom:60px;
+}
+figure .inner a{
+  display: block;
+  width: 400px;
+  height: 30px;
+  border: 1px solid #bbb;
+  font:bold 11px/30px Arial;
+  color: #fff;
+  text-align: center;
+  letter-spacing: 1px;
+  transition: .5s;
+}
+figure .inner a:hover{
+  background-color: #fff;
+  color: #555;
+}
+/*NEWS*/
+section{
+  width: 100%;
+  padding: 200px 0;
+}
+section .inner h1{
+  font:bold 24px/1 Arial;
+  color: #555;
+  text-align: center;
+  margin-bottom: 50px;
+}
+section .inner .wrap{
+  width: 100%;
+  display: flex;
+  gap: 20px;
+}
+section .inner .wrap article h2{
+  margin-bottom: 10px;
+}
+section .inner .wrap article h2 a{
+  font:bold 16px/1 Arial;
+  color:#555;
+}
+section .inner .wrap article p{
+  font:14px/1.4 Arial;
+  color: #777;
+}
+section .inner .wrap article .pic{
+  width: 100%;
+  height: 120px;
+  background-color: #333;
+  margin-bottom: 15px;
+}
+section .pic img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /*pic프레임안에 이미지를 가로세로 비율을 유지하여 채움*/
+}
+/*footer*/
+footer{
+  width: 100%;
+  background-color: #333;
+  padding: 100px 0;
+  border-top:1px solid #888 ;
+}
+footer .inner .upper{
+  width: 100%;
+  border-bottom: 1px solid #777;
+  padding-bottom:20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer .inner .upper h1{
+  font:bold 24px/1 Arial;
+  color: #666;
+}
+footer .inner .upper ul{
+  display: flex;
+  gap: 20px;
+}
+footer .inner .upper ul li a{
+  font: bold 14px/ Arial;
+  color: #666;
+}
+footer .inner .lower{
+  width: 100%;
+  padding-top:20px ;
+}
+footer .inner .lower address{
+  font: 12px/1.3 Arial;
+  color: #777;
+  margin-bottom:20px;
+}
+footer .inner .lower p{
+  font-size: 12px/1 Arial;
+  color: #777;
+}
